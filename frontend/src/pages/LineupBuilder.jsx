@@ -25,7 +25,7 @@ function LineupCard({ combo, isTop }) {
           <div style={{ fontSize: 20, fontWeight: 800, color: isTop ? 'var(--green)' : 'var(--accent)' }}>
             {(combo.overall_score * 100).toFixed(1)}
           </div>
-          <div style={{ fontSize: 11, color: 'var(--muted)' }}>lineup score</div>
+          <div style={{ fontSize: 12, color: 'var(--muted)' }}>lineup score</div>
         </div>
       </div>
 
@@ -51,12 +51,12 @@ function LineupCard({ combo, isTop }) {
           { label: 'Strength', value: combo.combined_strength },
         ].map(m => (
           <div key={m.label}>
-            <div style={{ fontSize: 11, color: 'var(--muted)', marginBottom: 4 }}>{m.label}</div>
+            <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 4 }}>{m.label}</div>
             <StrengthBar value={m.value} />
           </div>
         ))}
         <div>
-          <div style={{ fontSize: 11, color: 'var(--muted)', marginBottom: 4 }}>Cats Covered</div>
+          <div style={{ fontSize: 12, color: 'var(--muted)', marginBottom: 4 }}>Cats Covered</div>
           <div style={{ fontWeight: 700, color: 'var(--accent)' }}>
             {combo.categories_covered} / {combo.total_categories}
           </div>
@@ -70,7 +70,7 @@ function LineupCard({ combo, isTop }) {
 
       {/* Gaps */}
       {combo.gaps?.length > 0 && (
-        <div style={{ marginTop: 8, fontSize: 11, color: 'var(--red)' }}>
+        <div style={{ marginTop: 8, fontSize: 12, color: 'var(--red)' }}>
           ⚠️ Gaps: {combo.gaps.slice(0, 4).join(' · ')}
           {combo.gaps.length > 4 && ` +${combo.gaps.length - 4} more`}
         </div>

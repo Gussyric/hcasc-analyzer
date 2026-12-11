@@ -29,14 +29,14 @@ export default function CategoryHeatmap({ coverage }) {
             borderRadius: 8,
             padding: '10px 12px',
           }}>
-            <div style={{ fontSize: 11, color: text, fontWeight: 700, marginBottom: 4 }}>
+            <div style={{ fontSize: 12, color: text, fontWeight: 700, marginBottom: 4 }}>
               {(data.best_accuracy * 100).toFixed(0)}%
             </div>
             <div style={{ fontSize: 12, color: 'var(--text)', fontWeight: 500, lineHeight: 1.3 }}>
               {cat}
             </div>
             {data.best_player && (
-              <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 4 }}>
+              <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
                 ↑ {data.best_player}
               </div>
             )}

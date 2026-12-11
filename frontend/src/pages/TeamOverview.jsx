@@ -136,7 +136,7 @@ export default function TeamOverview() {
               <div key={s.label} className="card" style={{ textAlign: 'center' }}>
                 <div style={{ fontSize: 26, fontWeight: 800, color: 'var(--accent)' }}>{s.value}</div>
                 <div style={{ fontSize: 12, fontWeight: 600, marginTop: 4 }}>{s.label}</div>
-                <div style={{ fontSize: 11, color: 'var(--muted)' }}>{s.sub}</div>
+                <div style={{ fontSize: 12, color: 'var(--muted)' }}>{s.sub}</div>
               </div>
             ))}
           </div>
@@ -150,7 +150,7 @@ export default function TeamOverview() {
               <ResponsiveContainer width="100%" height={250}>
                 <RadarChart data={radarData}>
                   <PolarGrid stroke="var(--border)" />
-                  <PolarAngleAxis dataKey="cat" tick={{ fill: 'var(--muted)', fontSize: 11 }} />
+                  <PolarAngleAxis dataKey="cat" tick={{ fill: 'var(--muted)', fontSize: 12 }} />
                   <Radar dataKey="value" stroke="var(--accent)" fill="var(--accent)" fillOpacity={0.25} />
                   <Tooltip contentStyle={{ background: 'var(--surface)', border: '1px solid var(--border)' }} />
                 </RadarChart>

@@ -44,7 +44,7 @@ export default function App() {
             <div style={{ fontSize: 13, fontWeight: 700, color: 'var(--accent)', letterSpacing: 1 }}>
               HCASC ANALYZER
             </div>
-            <div style={{ fontSize: 11, color: 'var(--muted)', marginTop: 4 }}>
+            <div style={{ fontSize: 12, color: 'var(--muted)', marginTop: 4 }}>
               Team & Player Intelligence
             </div>
           </div>

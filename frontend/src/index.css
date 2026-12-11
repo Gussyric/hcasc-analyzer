@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap');
 
 /* Light mode (default) — Benedict College purple (Pantone 254 C ≈ #981D97)
    and gold (#FFD700), refined for UI use. */
@@ -27,7 +27,7 @@
   --radius: 12px;
 
   --font-display: 'Playfair Display', Georgia, serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
 }
 
 /* Dark mode override */
@@ -63,10 +63,13 @@ body {
   font-family: var(--font-body);
   font-size: 14px;
   line-height: 1.6;
+  font-variant-numeric: tabular-nums;
   transition: background 0.2s, color 0.2s;
 }
 
 h1, h2, h3 { font-family: var(--font-display); }
+
+p, li { text-wrap: pretty; max-width: 60ch; }
 
 a { color: var(--accent); text-decoration: none; }
 

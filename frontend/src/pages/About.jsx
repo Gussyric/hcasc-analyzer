@@ -25,7 +25,7 @@ const PAGES = [
   {
     icon: '⚔️',
     name: 'Head-to-Head',
-    desc: 'Compares two teams directly — category-by-category advantages, player-vs-player matchups by strength rank, UC strategy, and a scouting report.',
+    desc: 'Compares two teams directly: category-by-category advantages, player-vs-player matchups by strength rank, UC strategy, and a scouting report.',
   },
 ];
 
@@ -54,9 +54,9 @@ export default function About() {
       </p>
 
       <Card style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 32, flexWrap: 'wrap' }}>
-        <p style={{ lineHeight: 1.7, flex: '2 1 420px', maxWidth: 640 }}>
+        <p style={{ lineHeight: 1.7, flex: '2 1 420px', maxWidth: '60ch' }}>
           HCASC Analyzer turns official HCASC National Qualifying Tournament (NQT) scoresheets and
-          results PDFs into team and player intelligence — category strengths and gaps, lineup
+          results PDFs into team and player intelligence: category strengths and gaps, lineup
           recommendations, Ultimate Challenge strategy, and head-to-head scouting reports.
         </p>
         {stats && (
@@ -103,15 +103,15 @@ export default function About() {
               &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;÷ Σ(attempts) + UC_attempts
             </div>
             <p style={{ marginTop: 14, fontSize: 13, color: 'var(--muted)', lineHeight: 1.7 }}>
-              Category <em>coverage</em> (the heatmap, "top/weak categories") is different — that
+              Category <em>coverage</em> (the heatmap, "top/weak categories") is different. That
               uses each category's <em>best</em> player, since "does someone on this roster know
               this" is a best-player question even though overall strength isn't.
             </p>
           </div>
           <ul style={{ paddingLeft: 20, fontSize: 13, color: 'var(--muted)', lineHeight: 1.9, margin: 0 }}>
-            <li style={{ marginBottom: 12 }}><strong style={{ color: 'var(--text)' }}>Category accuracy is pooled across the whole roster</strong> — total correct ÷ total attempts for everyone who's faced that category, not just whoever did best. Players are assigned by round in this format, not routed to their specialty, so a team-wide number is more realistic than a single star's ceiling.</li>
-            <li style={{ marginBottom: 12 }}><strong style={{ color: 'var(--text)' }}>Every term is weighted by its own sample size.</strong> A category decided over 10 questions counts far more than one decided by a single buzz — and a 0% result counts too, since silently dropping bad categories would be its own kind of bias.</li>
-            <li><strong style={{ color: 'var(--text)' }}>UC is folded in as one more weighted term</strong>, not a separate fixed percentage — it's worth up to 500 points a game, often more than the entire Face-Off round, so it earns influence proportional to how much of it a team has actually played.</li>
+            <li style={{ marginBottom: 12 }}><strong style={{ color: 'var(--text)' }}>Category accuracy is pooled across the whole roster.</strong> Total correct ÷ total attempts for everyone who's faced that category, not just whoever did best. Players are assigned by round in this format, not routed to their specialty, so a team-wide number is more realistic than a single star's ceiling.</li>
+            <li style={{ marginBottom: 12 }}><strong style={{ color: 'var(--text)' }}>Every term is weighted by its own sample size.</strong> A category decided over 10 questions counts far more than one decided by a single buzz. A 0% result counts too, since silently dropping bad categories would be its own kind of bias.</li>
+            <li><strong style={{ color: 'var(--text)' }}>UC is folded in as one more weighted term</strong>, not a separate fixed percentage. It's worth up to 500 points a game, often more than the entire Face-Off round, so it earns influence proportional to how much of it a team has actually played.</li>
           </ul>
         </div>
       </Card>
@@ -125,11 +125,11 @@ export default function About() {
               "+ Upload PDF" control on Team Overview:
             </p>
             <ul style={{ marginTop: 10, paddingLeft: 20, fontSize: 13, color: 'var(--muted)', lineHeight: 1.9 }}>
-              <li><strong style={{ color: 'var(--text)' }}>Scoresheets</strong> — one per game, giving every Face-Off question's category and points, plus the Ultimate Challenge result</li>
-              <li><strong style={{ color: 'var(--text)' }}>Summary documents</strong> — PlayerStats, ResultsByTeam, RoundRobinResults, and PlayoffResults, giving official per-category player accuracy and standings</li>
+              <li><strong style={{ color: 'var(--text)' }}>Scoresheets:</strong> one per game, giving every Face-Off question's category and points, plus the Ultimate Challenge result</li>
+              <li><strong style={{ color: 'var(--text)' }}>Summary documents:</strong> PlayerStats, ResultsByTeam, RoundRobinResults, and PlayoffResults, giving official per-category player accuracy and standings</li>
             </ul>
             <p style={{ marginTop: 10, fontSize: 13, color: 'var(--muted)', lineHeight: 1.7 }}>
-              Re-uploading a file that's already been processed is a safe no-op — every import is
+              Re-uploading a file that's already been processed is a safe no-op. Every import is
               checked against a hash of the file's contents before anything is written.
             </p>
           </Card>
@@ -139,9 +139,9 @@ export default function About() {
           <SectionTitle>Good to know</SectionTitle>
           <Card>
             <ul style={{ paddingLeft: 20, fontSize: 13, color: 'var(--muted)', lineHeight: 1.9, margin: 0 }}>
-              <li style={{ marginBottom: 10 }}>Ultimate Challenge points aren't attributed to a specific player — it's a whole-team category pick, so player point totals only ever cover Face-Off + Bonus.</li>
+              <li style={{ marginBottom: 10 }}>Ultimate Challenge points aren't attributed to a specific player. It's a whole-team category pick, so player point totals only ever cover Face-Off + Bonus.</li>
               <li style={{ marginBottom: 10 }}>"Record" and "Points Scored" combine round-robin and playoff games; the breakdown between the two is shown in the small text underneath.</li>
-              <li>A handful of Face-Off rows (well under 1% of all questions) get skipped rather than recorded when a category name is a bare number with no letters at all to anchor the parser on — safer to drop than to risk a corrupted category or player name.</li>
+              <li>A handful of Face-Off rows (well under 1% of all questions) get skipped rather than recorded when a category name is a bare number with no letters at all to anchor the parser on. It's safer to drop than to risk a corrupted category or player name.</li>
             </ul>
           </Card>
         </div>

@@ -119,8 +119,8 @@ export default function PlayerProfiles() {
                 <div style={{ fontWeight: 700, marginBottom: 16 }}>Accuracy by Category</div>
                 <ResponsiveContainer width="100%" height={Math.max(200, chartData.length * 28)}>
                   <BarChart data={chartData} layout="vertical" margin={{ left: 10 }}>
-                    <XAxis type="number" domain={[0, 100]} tick={{ fill: 'var(--muted)', fontSize: 11 }} tickFormatter={v => `${v}%`} />
-                    <YAxis type="category" dataKey="cat" tick={{ fill: 'var(--text)', fontSize: 11 }} width={140} />
+                    <XAxis type="number" domain={[0, 100]} tick={{ fill: 'var(--muted)', fontSize: 12 }} tickFormatter={v => `${v}%`} />
+                    <YAxis type="category" dataKey="cat" tick={{ fill: 'var(--text)', fontSize: 12 }} width={140} />
                     <Tooltip
                       contentStyle={{ background: 'var(--surface)', border: '1px solid var(--border)', fontSize: 12 }}
                       formatter={(v) => [`${v}%`, 'Accuracy']}

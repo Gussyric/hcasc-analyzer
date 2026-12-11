@@ -62,20 +62,20 @@ export default function UltimateChallenge() {
               </div>
               <div style={{ display: 'flex', gap: 24, marginTop: 14 }}>
                 <div>
-                  <div style={{ fontSize: 11, color: 'var(--muted)' }}>Your accuracy</div>
+                  <div style={{ fontSize: 12, color: 'var(--muted)' }}>Your accuracy</div>
                   <div style={{ fontWeight: 700, color: 'var(--green)', fontSize: 18 }}>
                     {(rec.your_accuracy * 100).toFixed(1)}%
                   </div>
                 </div>
                 <div>
-                  <div style={{ fontSize: 11, color: 'var(--muted)' }}>Avg pts/game</div>
+                  <div style={{ fontSize: 12, color: 'var(--muted)' }}>Avg pts/game</div>
                   <div style={{ fontWeight: 700, color: 'var(--accent)', fontSize: 18 }}>
                     {rec.your_avg_points.toFixed(0)}
                   </div>
                 </div>
                 {rec.opponent_accuracy !== null && (
                   <div>
-                    <div style={{ fontSize: 11, color: 'var(--muted)' }}>Opp accuracy</div>
+                    <div style={{ fontSize: 12, color: 'var(--muted)' }}>Opp accuracy</div>
                     <div style={{ fontWeight: 700, color: 'var(--red)', fontSize: 18 }}>
                       {(rec.opponent_accuracy * 100).toFixed(1)}%
                     </div>
@@ -91,8 +91,8 @@ export default function UltimateChallenge() {
               <div style={{ fontWeight: 700, marginBottom: 16 }}>UC Accuracy by Category</div>
               <ResponsiveContainer width="100%" height={Math.max(180, chartData.length * 36)}>
                 <BarChart data={chartData} layout="vertical">
-                  <XAxis type="number" domain={[0, 100]} tick={{ fill: 'var(--muted)', fontSize: 11 }} tickFormatter={v => `${v}%`} />
-                  <YAxis type="category" dataKey="cat" tick={{ fill: 'var(--text)', fontSize: 11 }} width={150} />
+                  <XAxis type="number" domain={[0, 100]} tick={{ fill: 'var(--muted)', fontSize: 12 }} tickFormatter={v => `${v}%`} />
+                  <YAxis type="category" dataKey="cat" tick={{ fill: 'var(--text)', fontSize: 12 }} width={150} />
                   <Tooltip
                     contentStyle={{ background: 'var(--surface)', border: '1px solid var(--border)', fontSize: 12 }}
                     formatter={(v, name) => name === 'acc' ? [`${v}%`, 'Accuracy'] : [v, 'Avg Pts']}
@@ -136,7 +136,7 @@ export default function UltimateChallenge() {
                             {opt.opponent_accuracy !== null
                               ? <>
                                   {(opt.opponent_accuracy * 100).toFixed(1)}%
-                                  <span style={{ fontSize: 11, opacity: 0.6 }}> ({opt.opponent_times_selected}×)</span>
+                                  <span style={{ fontSize: 12, opacity: 0.6 }}> ({opt.opponent_times_selected}×)</span>
                                 </>
                               : '—'}
                           </td>

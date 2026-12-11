@@ -139,7 +139,7 @@ export default function HeadToHead() {
                     <div key={`l${i}`} style={{ padding: '6px 0', borderBottom: '1px solid var(--border)', color: t1color, fontWeight: cat.advantage === 'team1' ? 700 : 400, ...(cat.team1_accuracy === null ? dimStyle : {}) }}>
                       {cat.team1_accuracy !== null ? `${(cat.team1_accuracy * 100).toFixed(0)}%` : 'no data'}
                     </div>,
-                    <div key={`c${i}`} style={{ padding: '6px 4px', borderBottom: '1px solid var(--border)', textAlign: 'center', color: 'var(--muted)', fontSize: 11 }} title={oneSided ? `Only ${cat.advantage === 'team1_only' ? t1.name : t2.name} has played this category` : undefined}>
+                    <div key={`c${i}`} style={{ padding: '6px 4px', borderBottom: '1px solid var(--border)', textAlign: 'center', color: 'var(--muted)', fontSize: 12 }} title={oneSided ? `Only ${cat.advantage === 'team1_only' ? t1.name : t2.name} has played this category` : undefined}>
                       {cat.category.length > 18 ? cat.category.slice(0, 16) + '…' : cat.category}
                     </div>,
                     <div key={`r${i}`} style={{ padding: '6px 0', borderBottom: '1px solid var(--border)', color: t2color, fontWeight: cat.advantage === 'team2' ? 700 : 400, textAlign: 'right', ...(cat.team2_accuracy === null ? dimStyle : {}) }}>
@@ -191,7 +191,7 @@ export default function HeadToHead() {
                 <div key={team.name} className="card" style={{ border: `1px solid ${color}33` }}>
                   <div style={{ fontWeight: 700, color, marginBottom: 10 }}>{team.name}</div>
                   <div style={{ marginBottom: 10 }}>
-                    <div style={{ fontSize: 11, color: 'var(--muted)' }}>UC Strength</div>
+                    <div style={{ fontSize: 12, color: 'var(--muted)' }}>UC Strength</div>
                     <StrengthBar value={strength} />
                   </div>
                   {rec ? (
